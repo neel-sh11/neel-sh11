@@ -31,7 +31,9 @@ I build hands-on projects to understand how systems work, how they get attacked,
 
 ## 🚀 Featured Projects
 
-### 🔐 Cybersecurity Portfolio
+✅ Completed &nbsp;·&nbsp; 🚧 In progress
+
+### 🔐 Cybersecurity Portfolio (all completed ✅)
 
 | Project | What it covers |
 |---|---|
@@ -43,11 +45,11 @@ I build hands-on projects to understand how systems work, how they get attacked,
 
 ### 💻 Development
 
-| Project | What it covers |
-|---|---|
-| [**SecKit**](https://neel-sh11.github.io/Security_Toolkit) | Browser-based security toolkit built with HTML, CSS and vanilla JavaScript. [Live demo](https://neel-sh11.github.io/Security_Toolkit) |
-| **NetPulse** | Network health and latency monitor built with Python, Streamlit and Plotly |
-| **VEYRA** | Full-stack AI character chat platform: authentication, databases, real-time communication |
+| Project | Status | What it covers |
+|---|---|---|
+| [**SecKit**](https://neel-sh11.github.io/Security_Toolkit) | ✅ Completed | Browser-based security toolkit built with HTML, CSS and vanilla JavaScript. [Live demo](https://neel-sh11.github.io/Security_Toolkit) |
+| **NetPulse** | ✅ Completed | Network health and latency monitor built with Python, Streamlit and Plotly |
+| **VEYRA** | 🚧 In progress | Full-stack AI character chat platform: authentication, databases, real-time communication. Currently being improved |
 
 ---
 
@@ -57,6 +59,7 @@ I build hands-on projects to understand how systems work, how they get attacked,
 - SOC operations and SIEM fundamentals
 - Linux command line and SQL/DBMS
 - Cybersecurity frameworks and GRC practices
+- Improving VEYRA: full-stack development and backend architecture
 
 ---
 
